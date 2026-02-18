@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>🧠 Quiz App</h1>
+
+    <!-- Name Entry -->
+    <div id="name-section">
+      <input type="text" id="username" placeholder="Enter your name">
+      <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Category Selection -->
+    <div id="category-section" class="hidden">
+      <h2>Select a Category</h2>
+      <div class="categories">
+        <button class="category-btn" data-category="Countries">🌍 Countries</button>
+        <button class="category-btn" data-category="Animals">🐾 Animals</button>
+        <button class="category-btn" data-category="Literature">📚 Literature</button>
+        <button class="category-btn" data-category="Planets">🪐 Planets</button>
+        <button class="category-btn" data-category="History">🏛 History</button>
+        <button class="category-btn" data-category="Sports">🏅 Sports</button>
+      </div>
+    </div>
+
+    <!-- Quiz Section -->
+    <div id="quiz-section" class="hidden">
+      <div id="question-container">
+        <h2 id="question">Question text</h2>
+        <div id="options"></div>
+      </div>
+      <div class="quiz-info">
+        <p id="timer">Time: 30s</p>
+        <p id="score">Score: 0</p>
+      </div>
+      <button id="next-btn">Next</button>
+    </div>
+
+    <!-- Result Section -->
+    <div id="result-section" class="hidden">
+      <h2>Your Score: <span id="final-score"></span></h2>
+      <button id="restart-btn">Restart Quiz</button>
+    </div>
+
+    <!-- Leaderboard Section -->
+    <div id="leaderboard-section">
+      <h2>🏆 Leaderboard</h2>
+      <ul id="leaderboard-list"></ul>
+      <button id="clear-btn">Clear Leaderboard</button>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 500px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 0.8s ease-in-out;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Name entry */
+#name-section input {
+  padding: 10px;
+  border: 2px solid #9face6;
+  border-radius: 8px;
+  width: 70%;
+  margin-bottom: 15px;
+}
+
+#start-btn {
+  padding: 12px 20px;
+  background: #74ebd5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+#start-btn:hover {
+  background: #9face6;
+  color: #fff;
+}
+
+/* Categories */
+.categories {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.category-btn {
+  padding: 12px;
+  border: 2px solid #9face6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 15px;
+}
+
+.category-btn:hover {
+  background: #74ebd5;
+  color: #fff;
+}
+
+/* Quiz section */
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  padding: 10px;
+  border: 2px solid #9face6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.option-btn:hover {
+  background: #74ebd5;
+  color: #fff;
+}
+
+.quiz-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+#next-btn {
+  background: #74ebd5;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+#next-btn:hover {
+  background: #9face6;
+  color: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+#leaderboard-list {
+  list-style: none;
+  padding: 0;
+}
+
+#leaderboard-list li {
+  background: #f9f9f9;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+#clear-btn {
+  margin-top: 10px;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#clear-btn:hover {
+  background: #e74c3c;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+#restart-btn {
+  margin-top: 15px;
+  background: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#restart-btn:hover {
+  background: #45a049;
+  transform: scale(1.05);
+}
